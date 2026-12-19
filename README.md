@@ -1,4 +1,4 @@
-# Acervo Jamildo Melo (Build Jekyll de 15 Anos de Reportagens)
+# Acervo Jamildo Melo (Build Jekyll de 15 Anos de Reportagens)- PRIMEIRA VERSÃO QUE NÃO DEU CERTO, SALVO PARA MEMÓRIA
 
 Site estático de arquivo jornalístico em Jekyll (repositório público) desenvolvido por **Cynara Maíra** com auxílio de inteligência artificial para o portal **jamildo.com**.
 
